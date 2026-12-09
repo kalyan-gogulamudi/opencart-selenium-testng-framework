@@ -1,0 +1,9 @@
+2026-12-09 18:54:21.341 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TestListener - Test STARTED: TC_AccountRegistrationTest.verify_account_registration
+2026-12-09 18:54:21.372 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - ***** Starting Test case of Registration ********
+2026-12-09 18:54:21.683 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Clicked on my account link
+2026-12-09 18:54:22.509 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Clicked on registration link
+2026-12-09 18:54:23.153 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - user name: SvVrW@gmail.com 
+2026-12-09 18:54:23.729 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - password: mSc@517
+2026-12-09 18:54:25.330 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Validating confirmation message
+2026-12-09 18:54:25.388 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - *********Finished the test case **********
+2026-12-09 18:54:25.418 [main] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TestListener - Test PASSED: verify_account_registration

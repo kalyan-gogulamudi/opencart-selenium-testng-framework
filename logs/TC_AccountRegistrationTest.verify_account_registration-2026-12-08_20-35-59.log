@@ -1,0 +1,15 @@
+2026-12-08 20:35:59.876 [TestNG-tests-3] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TestListener - Test STARTED: TC_AccountRegistrationTest.verify_account_registration
+2026-12-08 20:35:59.887 [TestNG-tests-3] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - ***** Starting Test case of Registration ********
+2026-12-08 20:36:04.999 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TestListener - Test STARTED: TC_AccountRegistrationTest.verify_account_registration
+2026-12-08 20:36:05.027 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - ***** Starting Test case of Registration ********
+2026-12-08 20:36:05.352 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Clicked on my account link
+2026-12-08 20:36:06.796 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Clicked on registration link
+2026-12-08 20:36:12.407 [TestNG-tests-2] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TestListener - Test STARTED: TC_AccountRegistrationTest.verify_account_registration
+2026-12-08 20:36:12.418 [TestNG-tests-2] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - ***** Starting Test case of Registration ********
+2026-12-08 20:36:13.364 [TestNG-tests-2] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Clicked on my account link
+2026-12-08 20:36:13.455 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - user name: BVqir@gmail.com 
+2026-12-08 20:36:14.306 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - password: nnV@744
+2026-12-08 20:36:20.710 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Validating confirmation message
+2026-12-08 20:36:20.816 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - *********Finished the test case **********
+2026-12-08 20:36:20.827 [TestNG-tests-1] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TestListener - Test PASSED: verify_account_registration
+2026-12-08 20:36:22.783 [TestNG-tests-2] [TestCase: TC_AccountRegistrationTest.verify_account_registration] INFO  TC_AccountRegistrationTest - Clicked on registration link

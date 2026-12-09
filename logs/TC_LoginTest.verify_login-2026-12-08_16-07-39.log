@@ -1,0 +1,5 @@
+2026-12-08 16:07:39.604 [main] [TestCase: TC_LoginTest.verify_login] INFO  TestListener - Test STARTED: TC_LoginTest.verify_login
+2026-12-08 16:07:39.621 [main] [TestCase: TC_LoginTest.verify_login] INFO  TC_LoginTest - ***********Starting TC Login************
+2026-12-08 16:07:40.130 [main] [TestCase: TC_LoginTest.verify_login] INFO  TC_LoginTest - Login page......
+2026-12-08 16:07:41.446 [main] [TestCase: TC_LoginTest.verify_login] INFO  TC_LoginTest - ************Finished TC Login TEST************
+2026-12-08 16:07:41.450 [main] [TestCase: TC_LoginTest.verify_login] INFO  TestListener - Test PASSED: verify_login
