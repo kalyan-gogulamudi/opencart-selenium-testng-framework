@@ -1,2 +1,2 @@
-cd D:\projects\SeleniumWedDriver\OpenCartSeleniumTestNG
+cd /d D:\projects\SeleniumWedDriver\OpenCartSeleniumTestNG
 mvn test
